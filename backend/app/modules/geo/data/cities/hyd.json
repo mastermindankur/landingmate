@@ -1,0 +1,306 @@
+{
+  "airport": {
+    "iata_code": "HYD",
+    "name": "Rajiv Gandhi International Airport",
+    "city": "Hyderabad",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "currency_code": "INR",
+    "latitude": 17.2403,
+    "longitude": 78.4294
+  },
+  "zones": [
+    {
+      "slug": "central-hills",
+      "name": "Central Hyderabad",
+      "areas": [
+        {
+          "name": "Banjara Hills",
+          "is_popular": true,
+          "latitude": 17.4177,
+          "longitude": 78.4399
+        },
+        {
+          "name": "Jubilee Hills",
+          "is_popular": true,
+          "latitude": 17.4308,
+          "longitude": 78.4103
+        },
+        {
+          "name": "Ameerpet",
+          "is_popular": false,
+          "latitude": 17.4375,
+          "longitude": 78.4483
+        },
+        {
+          "name": "Begumpet",
+          "is_popular": false,
+          "latitude": 17.4462,
+          "longitude": 78.463
+        },
+        {
+          "name": "Panjagutta",
+          "is_popular": false,
+          "latitude": 17.4254,
+          "longitude": 78.4518
+        },
+        {
+          "name": "Somajiguda",
+          "is_popular": false,
+          "latitude": 17.4255,
+          "longitude": 78.4585
+        },
+        {
+          "name": "Tolichowli / Shaikpet",
+          "is_popular": false,
+          "latitude": 17.3995,
+          "longitude": 78.413
+        }
+      ]
+    },
+    {
+      "slug": "east-uppal",
+      "name": "East Hyderabad",
+      "areas": [
+        {
+          "name": "LB Nagar",
+          "is_popular": true,
+          "latitude": 17.3502,
+          "longitude": 78.5511
+        },
+        {
+          "name": "Uppal",
+          "is_popular": true,
+          "latitude": 17.4025,
+          "longitude": 78.5613
+        },
+        {
+          "name": "Habsiguda",
+          "is_popular": false,
+          "latitude": 17.4155,
+          "longitude": 78.5427
+        }
+      ]
+    },
+    {
+      "slug": "kukatpally-nw",
+      "name": "Kukatpally & North-West",
+      "areas": [
+        {
+          "name": "Kukatpally (KPHB)",
+          "is_popular": true,
+          "latitude": 17.4877,
+          "longitude": 78.3997
+        },
+        {
+          "name": "Miyapur",
+          "is_popular": true,
+          "latitude": 17.4982,
+          "longitude": 78.3568
+        },
+        {
+          "name": "Bachupally",
+          "is_popular": false,
+          "latitude": 17.5366,
+          "longitude": 78.3645
+        },
+        {
+          "name": "Chanda Nagar",
+          "is_popular": false,
+          "latitude": 17.4535,
+          "longitude": 78.3944
+        },
+        {
+          "name": "Hafeezpet",
+          "is_popular": false,
+          "latitude": 17.4834,
+          "longitude": 78.3611
+        },
+        {
+          "name": "Nizampet",
+          "is_popular": false,
+          "latitude": 17.4945,
+          "longitude": 78.4
+        }
+      ]
+    },
+    {
+      "slug": "north-secunderabad",
+      "name": "North / Secunderabad",
+      "areas": [
+        {
+          "name": "Kompally",
+          "is_popular": true,
+          "latitude": 17.5355,
+          "longitude": 78.5097
+        },
+        {
+          "name": "Secunderabad",
+          "is_popular": true,
+          "latitude": 17.4337,
+          "longitude": 78.5007
+        },
+        {
+          "name": "Bowenpally",
+          "is_popular": false,
+          "latitude": 17.4652,
+          "longitude": 78.4729
+        },
+        {
+          "name": "Sainikpuri",
+          "is_popular": false,
+          "latitude": 17.4892,
+          "longitude": 78.5425
+        }
+      ]
+    },
+    {
+      "slug": "south-shamshabad",
+      "name": "South / Shamshabad & Attapur",
+      "areas": [
+        {
+          "name": "Attapur",
+          "is_popular": true,
+          "latitude": 17.3672,
+          "longitude": 78.4307
+        },
+        {
+          "name": "Mehdipatnam",
+          "is_popular": true,
+          "latitude": 17.3943,
+          "longitude": 78.4343
+        },
+        {
+          "name": "Rajendranagar",
+          "is_popular": false,
+          "latitude": 17.3346,
+          "longitude": 78.4087
+        },
+        {
+          "name": "Shamshabad",
+          "is_popular": false,
+          "latitude": 17.2573,
+          "longitude": 78.3451
+        }
+      ]
+    },
+    {
+      "slug": "west-it",
+      "name": "West IT Corridor (Cyberabad)",
+      "areas": [
+        {
+          "name": "Financial District",
+          "is_popular": true,
+          "latitude": 17.4043,
+          "longitude": 78.3305
+        },
+        {
+          "name": "Gachibowli",
+          "is_popular": true,
+          "latitude": 17.4436,
+          "longitude": 78.352
+        },
+        {
+          "name": "HITEC City",
+          "is_popular": true,
+          "latitude": 17.449,
+          "longitude": 78.3831
+        },
+        {
+          "name": "Kondapur",
+          "is_popular": true,
+          "latitude": 17.4588,
+          "longitude": 78.3731
+        },
+        {
+          "name": "Madhapur",
+          "is_popular": true,
+          "latitude": 17.4409,
+          "longitude": 78.3916
+        },
+        {
+          "name": "Kokapet",
+          "is_popular": false,
+          "latitude": 17.4043,
+          "longitude": 78.3305
+        },
+        {
+          "name": "Manikonda",
+          "is_popular": false,
+          "latitude": 17.4,
+          "longitude": 78.3862
+        },
+        {
+          "name": "Narsingi",
+          "is_popular": false,
+          "latitude": 17.3887,
+          "longitude": 78.3592
+        },
+        {
+          "name": "Raidurg / Nanakramguda",
+          "is_popular": false,
+          "latitude": 17.4201,
+          "longitude": 78.3797
+        },
+        {
+          "name": "Tellapur",
+          "is_popular": false,
+          "latitude": 17.4503,
+          "longitude": 78.3009
+        }
+      ]
+    }
+  ],
+  "compatibility": [
+    {
+      "zone_a": "west-it",
+      "zone_b": "kukatpally-nw",
+      "score": 82,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "west-it",
+      "zone_b": "central-hills",
+      "score": 78,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-hills",
+      "zone_b": "north-secunderabad",
+      "score": 80,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-hills",
+      "zone_b": "south-shamshabad",
+      "score": 75,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "west-it",
+      "zone_b": "south-shamshabad",
+      "score": 72,
+      "bidirectional": true
+    }
+  ],
+  "sample_flights": [
+    {
+      "airline_code": "6E",
+      "flight_number": "532",
+      "origin_iata": "BLR",
+      "arrival_time": "10:15"
+    },
+    {
+      "airline_code": "6E",
+      "flight_number": "6142",
+      "origin_iata": "BOM",
+      "arrival_time": "14:30"
+    },
+    {
+      "airline_code": "AI",
+      "flight_number": "544",
+      "origin_iata": "DEL",
+      "arrival_time": "11:20"
+    }
+  ]
+}

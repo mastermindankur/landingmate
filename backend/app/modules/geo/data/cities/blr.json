@@ -1,0 +1,258 @@
+{
+  "airport": {
+    "iata_code": "BLR",
+    "name": "Kempegowda International Airport",
+    "city": "Bengaluru",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "currency_code": "INR",
+    "latitude": 13.1986,
+    "longitude": 77.7066
+  },
+  "zones": [
+    {
+      "slug": "central-cbd",
+      "name": "Central Bengaluru (CBD)",
+      "areas": [
+        {
+          "name": "Koramangala",
+          "is_popular": true,
+          "latitude": 12.9357,
+          "longitude": 77.6241
+        },
+        {
+          "name": "MG Road / Indiranagar",
+          "is_popular": true,
+          "latitude": 12.9755,
+          "longitude": 77.6068
+        },
+        {
+          "name": "HAL Old Airport Road",
+          "is_popular": false,
+          "latitude": 12.9667,
+          "longitude": 77.6239
+        },
+        {
+          "name": "Ulsoor / Richmond Town",
+          "is_popular": false,
+          "latitude": 12.9779,
+          "longitude": 77.6247
+        }
+      ]
+    },
+    {
+      "slug": "east-it",
+      "name": "East IT Corridor (Mahadevapura / Whitefield)",
+      "areas": [
+        {
+          "name": "Bellandur",
+          "is_popular": true,
+          "latitude": 12.932,
+          "longitude": 77.6843
+        },
+        {
+          "name": "Marathahalli",
+          "is_popular": true,
+          "latitude": 12.9553,
+          "longitude": 77.6984
+        },
+        {
+          "name": "Whitefield",
+          "is_popular": true,
+          "latitude": 12.9957,
+          "longitude": 77.7579
+        },
+        {
+          "name": "Brookefield / Kundalahalli",
+          "is_popular": false,
+          "latitude": 12.9673,
+          "longitude": 77.7168
+        },
+        {
+          "name": "KR Puram",
+          "is_popular": false,
+          "latitude": 13.0075,
+          "longitude": 77.6959
+        },
+        {
+          "name": "Kadugodi / Hoodi",
+          "is_popular": false,
+          "latitude": 12.9922,
+          "longitude": 77.7342
+        },
+        {
+          "name": "Varthur / Sarjapur Road",
+          "is_popular": false,
+          "latitude": 12.9232,
+          "longitude": 77.7365
+        }
+      ]
+    },
+    {
+      "slug": "north-hebbal",
+      "name": "North Bengaluru (Yelahanka / Hebbal)",
+      "areas": [
+        {
+          "name": "Hebbal",
+          "is_popular": true,
+          "latitude": 13.0382,
+          "longitude": 77.5919
+        },
+        {
+          "name": "Manyata Tech Park",
+          "is_popular": true,
+          "latitude": 13.0483,
+          "longitude": 77.6211
+        },
+        {
+          "name": "Yelahanka",
+          "is_popular": true,
+          "latitude": 13.1007,
+          "longitude": 77.5963
+        },
+        {
+          "name": "Devanahalli / Aerospace Park",
+          "is_popular": false,
+          "latitude": 13.2484,
+          "longitude": 77.7134
+        },
+        {
+          "name": "Sahakara Nagar",
+          "is_popular": false,
+          "latitude": 13.0621,
+          "longitude": 77.5801
+        },
+        {
+          "name": "Thanisandra / Jakkur",
+          "is_popular": false,
+          "latitude": 13.0572,
+          "longitude": 77.6277
+        }
+      ]
+    },
+    {
+      "slug": "south-ecity",
+      "name": "South-East & Electronic City",
+      "areas": [
+        {
+          "name": "Electronic City",
+          "is_popular": true,
+          "latitude": 12.8488,
+          "longitude": 77.6483
+        },
+        {
+          "name": "HSR Layout",
+          "is_popular": true,
+          "latitude": 12.9116,
+          "longitude": 77.6389
+        },
+        {
+          "name": "BTM Layout",
+          "is_popular": false,
+          "latitude": 12.914,
+          "longitude": 77.6103
+        },
+        {
+          "name": "Banashankari",
+          "is_popular": false,
+          "latitude": 12.9278,
+          "longitude": 77.5566
+        },
+        {
+          "name": "Bannerghatta Road / Kudlu",
+          "is_popular": false,
+          "latitude": 12.9461,
+          "longitude": 77.6026
+        },
+        {
+          "name": "JP Nagar",
+          "is_popular": false,
+          "latitude": 12.9097,
+          "longitude": 77.5866
+        },
+        {
+          "name": "Jayanagar",
+          "is_popular": false,
+          "latitude": 12.9293,
+          "longitude": 77.5824
+        }
+      ]
+    },
+    {
+      "slug": "west-blr",
+      "name": "West Bengaluru",
+      "areas": [
+        {
+          "name": "Malleshwaram",
+          "is_popular": true,
+          "latitude": 13.0027,
+          "longitude": 77.5703
+        },
+        {
+          "name": "Rajajinagar",
+          "is_popular": true,
+          "latitude": 13.0005,
+          "longitude": 77.5496
+        },
+        {
+          "name": "Yeshwanthpur",
+          "is_popular": false,
+          "latitude": 13.0177,
+          "longitude": 77.5555
+        }
+      ]
+    }
+  ],
+  "compatibility": [
+    {
+      "zone_a": "north-hebbal",
+      "zone_b": "central-cbd",
+      "score": 80,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-cbd",
+      "zone_b": "south-ecity",
+      "score": 78,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-cbd",
+      "zone_b": "east-it",
+      "score": 75,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "east-it",
+      "zone_b": "south-ecity",
+      "score": 76,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "north-hebbal",
+      "zone_b": "west-blr",
+      "score": 78,
+      "bidirectional": true
+    }
+  ],
+  "sample_flights": [
+    {
+      "airline_code": "6E",
+      "flight_number": "6245",
+      "origin_iata": "DEL",
+      "arrival_time": "11:40"
+    },
+    {
+      "airline_code": "AI",
+      "flight_number": "504",
+      "origin_iata": "BOM",
+      "arrival_time": "16:25"
+    },
+    {
+      "airline_code": "QP",
+      "flight_number": "1345",
+      "origin_iata": "HYD",
+      "arrival_time": "19:15"
+    }
+  ]
+}

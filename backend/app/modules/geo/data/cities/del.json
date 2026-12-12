@@ -1,0 +1,426 @@
+{
+  "airport": {
+    "iata_code": "DEL",
+    "name": "Indira Gandhi International Airport",
+    "city": "Delhi",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "currency_code": "INR",
+    "latitude": 28.5562,
+    "longitude": 77.1
+  },
+  "zones": [
+    {
+      "slug": "central-delhi",
+      "name": "Central & New Delhi",
+      "areas": [
+        {
+          "name": "Connaught Place",
+          "is_popular": true,
+          "latitude": 28.6318,
+          "longitude": 77.2194
+        },
+        {
+          "name": "Karol Bagh / Rajendra Place",
+          "is_popular": true,
+          "latitude": 28.6432,
+          "longitude": 77.1784
+        },
+        {
+          "name": "Chanakyapuri",
+          "is_popular": false,
+          "latitude": 28.5947,
+          "longitude": 77.1885
+        },
+        {
+          "name": "India Gate / Barakhamba",
+          "is_popular": false,
+          "latitude": 28.6129,
+          "longitude": 77.2295
+        },
+        {
+          "name": "Jor Bagh / Golf Links",
+          "is_popular": false,
+          "latitude": 28.5865,
+          "longitude": 77.2125
+        }
+      ]
+    },
+    {
+      "slug": "east-delhi",
+      "name": "East Delhi",
+      "areas": [
+        {
+          "name": "Mayur Vihar",
+          "is_popular": true,
+          "latitude": 28.6099,
+          "longitude": 77.2926
+        },
+        {
+          "name": "Preet Vihar",
+          "is_popular": true,
+          "latitude": 28.6414,
+          "longitude": 77.2953
+        },
+        {
+          "name": "Laxmi Nagar",
+          "is_popular": false,
+          "latitude": 28.6306,
+          "longitude": 77.2775
+        },
+        {
+          "name": "Patparganj",
+          "is_popular": false,
+          "latitude": 28.6116,
+          "longitude": 77.2906
+        }
+      ]
+    },
+    {
+      "slug": "ghaziabad-faridabad",
+      "name": "Ghaziabad & Faridabad (NCR)",
+      "areas": [
+        {
+          "name": "Faridabad (NIT / Sec 15)",
+          "is_popular": true,
+          "latitude": 28.5223,
+          "longitude": 77.3087
+        },
+        {
+          "name": "Indirapuram",
+          "is_popular": true,
+          "latitude": 28.6415,
+          "longitude": 77.3714
+        },
+        {
+          "name": "Vaishali / Kaushambi",
+          "is_popular": true,
+          "latitude": 28.6436,
+          "longitude": 77.3246
+        },
+        {
+          "name": "Crossings Republik",
+          "is_popular": false,
+          "latitude": 28.6302,
+          "longitude": 77.4342
+        },
+        {
+          "name": "Greater Faridabad (Neharpar)",
+          "is_popular": false,
+          "latitude": 28.397,
+          "longitude": 77.35
+        },
+        {
+          "name": "Raj Nagar Extension",
+          "is_popular": false,
+          "latitude": 28.5742,
+          "longitude": 77.2387
+        }
+      ]
+    },
+    {
+      "slug": "gurugram",
+      "name": "Gurgaon (Gurugram)",
+      "areas": [
+        {
+          "name": "DLF Phases (1-5)",
+          "is_popular": true,
+          "latitude": 28.473,
+          "longitude": 77.095
+        },
+        {
+          "name": "Golf Course Road",
+          "is_popular": true,
+          "latitude": 28.5988,
+          "longitude": 77.2359
+        },
+        {
+          "name": "Gurugram Cyber City",
+          "is_popular": true,
+          "latitude": 28.4947,
+          "longitude": 77.087
+        },
+        {
+          "name": "MG Road Gurugram",
+          "is_popular": true,
+          "latitude": 28.4795,
+          "longitude": 77.0802
+        },
+        {
+          "name": "Dwarka Expressway",
+          "is_popular": false,
+          "latitude": 28.5472,
+          "longitude": 77.0442
+        },
+        {
+          "name": "Golf Course Extension",
+          "is_popular": false,
+          "latitude": 28.407,
+          "longitude": 77.094
+        },
+        {
+          "name": "Sector 29 / HUDA City",
+          "is_popular": false,
+          "latitude": 28.5474,
+          "longitude": 77.0233
+        },
+        {
+          "name": "Sohna Road",
+          "is_popular": false,
+          "latitude": 28.4143,
+          "longitude": 77.0424
+        },
+        {
+          "name": "Udyog Vihar",
+          "is_popular": false,
+          "latitude": 28.6822,
+          "longitude": 77.0884
+        }
+      ]
+    },
+    {
+      "slug": "noida",
+      "name": "Noida & Greater Noida",
+      "areas": [
+        {
+          "name": "Noida Sector 18",
+          "is_popular": true,
+          "latitude": 28.5812,
+          "longitude": 77.2708
+        },
+        {
+          "name": "Noida Sector 62",
+          "is_popular": true,
+          "latitude": 28.5812,
+          "longitude": 77.2708
+        },
+        {
+          "name": "Greater Noida / Pari Chowk",
+          "is_popular": false,
+          "latitude": 28.4671,
+          "longitude": 77.5138
+        },
+        {
+          "name": "Noida Expressway (Sec 135/150)",
+          "is_popular": false,
+          "latitude": 28.3739,
+          "longitude": 77.5413
+        },
+        {
+          "name": "Noida Sector 75-78",
+          "is_popular": false,
+          "latitude": 28.5735,
+          "longitude": 77.386
+        }
+      ]
+    },
+    {
+      "slug": "north-delhi",
+      "name": "North Delhi",
+      "areas": [
+        {
+          "name": "Pitampura",
+          "is_popular": true,
+          "latitude": 28.7033,
+          "longitude": 77.1322
+        },
+        {
+          "name": "Rohini",
+          "is_popular": true,
+          "latitude": 28.7063,
+          "longitude": 77.1088
+        },
+        {
+          "name": "Civil Lines",
+          "is_popular": false,
+          "latitude": 28.6807,
+          "longitude": 77.2226
+        },
+        {
+          "name": "Model Town",
+          "is_popular": false,
+          "latitude": 28.7073,
+          "longitude": 77.1885
+        },
+        {
+          "name": "North Campus (DU)",
+          "is_popular": false,
+          "latitude": 28.6891,
+          "longitude": 77.2135
+        }
+      ]
+    },
+    {
+      "slug": "south-delhi",
+      "name": "South Delhi",
+      "areas": [
+        {
+          "name": "Greater Kailash (GK)",
+          "is_popular": true,
+          "latitude": 28.5419,
+          "longitude": 77.2385
+        },
+        {
+          "name": "Hauz Khas",
+          "is_popular": true,
+          "latitude": 28.5498,
+          "longitude": 77.2078
+        },
+        {
+          "name": "Saket",
+          "is_popular": true,
+          "latitude": 28.5212,
+          "longitude": 77.2022
+        },
+        {
+          "name": "Vasant Kunj",
+          "is_popular": true,
+          "latitude": 28.5292,
+          "longitude": 77.1541
+        },
+        {
+          "name": "Vasant Vihar",
+          "is_popular": true,
+          "latitude": 28.5578,
+          "longitude": 77.1611
+        },
+        {
+          "name": "Defence Colony",
+          "is_popular": false,
+          "latitude": 28.5714,
+          "longitude": 77.233
+        },
+        {
+          "name": "Lajpat Nagar",
+          "is_popular": false,
+          "latitude": 28.5661,
+          "longitude": 77.2433
+        },
+        {
+          "name": "Malviya Nagar",
+          "is_popular": false,
+          "latitude": 28.5339,
+          "longitude": 77.2124
+        },
+        {
+          "name": "Nehru Place / Okhla",
+          "is_popular": false,
+          "latitude": 28.5485,
+          "longitude": 77.2557
+        }
+      ]
+    },
+    {
+      "slug": "west-delhi",
+      "name": "West Delhi",
+      "areas": [
+        {
+          "name": "Dwarka",
+          "is_popular": true,
+          "latitude": 28.6159,
+          "longitude": 77.0224
+        },
+        {
+          "name": "Janakpuri",
+          "is_popular": true,
+          "latitude": 28.6219,
+          "longitude": 77.0875
+        },
+        {
+          "name": "Rajouri Garden",
+          "is_popular": true,
+          "latitude": 28.6512,
+          "longitude": 77.1243
+        },
+        {
+          "name": "Naraina",
+          "is_popular": false,
+          "latitude": 28.6265,
+          "longitude": 77.135
+        },
+        {
+          "name": "Paschim Vihar",
+          "is_popular": false,
+          "latitude": 28.6696,
+          "longitude": 77.096
+        },
+        {
+          "name": "Punjabi Bagh",
+          "is_popular": false,
+          "latitude": 28.673,
+          "longitude": 77.1461
+        }
+      ]
+    }
+  ],
+  "compatibility": [
+    {
+      "zone_a": "south-delhi",
+      "zone_b": "central-delhi",
+      "score": 80,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "south-delhi",
+      "zone_b": "gurugram",
+      "score": 74,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-delhi",
+      "zone_b": "east-delhi",
+      "score": 78,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-delhi",
+      "zone_b": "north-delhi",
+      "score": 76,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-delhi",
+      "zone_b": "west-delhi",
+      "score": 75,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "east-delhi",
+      "zone_b": "noida",
+      "score": 82,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "east-delhi",
+      "zone_b": "ghaziabad-faridabad",
+      "score": 78,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "noida",
+      "zone_b": "ghaziabad-faridabad",
+      "score": 76,
+      "bidirectional": true
+    }
+  ],
+  "sample_flights": [
+    {
+      "airline_code": "6E",
+      "flight_number": "2114",
+      "origin_iata": "BOM",
+      "arrival_time": "09:45"
+    },
+    {
+      "airline_code": "AI",
+      "flight_number": "806",
+      "origin_iata": "BLR",
+      "arrival_time": "13:15"
+    },
+    {
+      "airline_code": "QP",
+      "flight_number": "1120",
+      "origin_iata": "HYD",
+      "arrival_time": "17:50"
+    }
+  ]
+}

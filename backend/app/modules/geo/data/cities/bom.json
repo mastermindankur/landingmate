@@ -1,0 +1,318 @@
+{
+  "airport": {
+    "iata_code": "BOM",
+    "name": "Chhatrapati Shivaji Maharaj International Airport",
+    "city": "Mumbai",
+    "country_code": "IN",
+    "timezone": "Asia/Kolkata",
+    "currency_code": "INR",
+    "latitude": 19.0896,
+    "longitude": 72.8656
+  },
+  "zones": [
+    {
+      "slug": "bkc-bandra",
+      "name": "BKC & Bandra-Santacruz",
+      "areas": [
+        {
+          "name": "BKC (Bandra Kurla Complex)",
+          "is_popular": true,
+          "latitude": 19.0593,
+          "longitude": 72.8613
+        },
+        {
+          "name": "Bandra West / East",
+          "is_popular": true,
+          "latitude": 19.0583,
+          "longitude": 72.8303
+        },
+        {
+          "name": "Khar",
+          "is_popular": false,
+          "latitude": 19.0682,
+          "longitude": 72.84
+        },
+        {
+          "name": "Santacruz",
+          "is_popular": false,
+          "latitude": 19.0796,
+          "longitude": 72.8471
+        }
+      ]
+    },
+    {
+      "slug": "central-mumbai",
+      "name": "Central Mumbai",
+      "areas": [
+        {
+          "name": "Dadar",
+          "is_popular": true,
+          "latitude": 19.0192,
+          "longitude": 72.8428
+        },
+        {
+          "name": "Lower Parel",
+          "is_popular": true,
+          "latitude": 18.9957,
+          "longitude": 72.8303
+        },
+        {
+          "name": "Worli",
+          "is_popular": true,
+          "latitude": 19.0117,
+          "longitude": 72.8179
+        },
+        {
+          "name": "Prabhadevi",
+          "is_popular": false,
+          "latitude": 19.0075,
+          "longitude": 72.8359
+        }
+      ]
+    },
+    {
+      "slug": "central-suburbs",
+      "name": "Eastern Suburbs & Powai",
+      "areas": [
+        {
+          "name": "Ghatkopar",
+          "is_popular": true,
+          "latitude": 19.0857,
+          "longitude": 72.9084
+        },
+        {
+          "name": "Powai",
+          "is_popular": true,
+          "latitude": 19.1187,
+          "longitude": 72.9073
+        },
+        {
+          "name": "Chembur",
+          "is_popular": false,
+          "latitude": 19.0548,
+          "longitude": 72.898
+        },
+        {
+          "name": "Kurla",
+          "is_popular": false,
+          "latitude": 19.0653,
+          "longitude": 72.8794
+        },
+        {
+          "name": "Mulund / Bhandup",
+          "is_popular": false,
+          "latitude": 19.1721,
+          "longitude": 72.9567
+        },
+        {
+          "name": "Vikhroli / Kanjurmarg",
+          "is_popular": false,
+          "latitude": 19.1115,
+          "longitude": 72.928
+        }
+      ]
+    },
+    {
+      "slug": "navi-mumbai",
+      "name": "Navi Mumbai & Panvel",
+      "areas": [
+        {
+          "name": "Kharghar",
+          "is_popular": true,
+          "latitude": 19.0258,
+          "longitude": 73.0592
+        },
+        {
+          "name": "Vashi",
+          "is_popular": true,
+          "latitude": 19.0632,
+          "longitude": 72.9988
+        },
+        {
+          "name": "Airoli / Ghansoli",
+          "is_popular": false,
+          "latitude": 19.1466,
+          "longitude": 72.9875
+        },
+        {
+          "name": "Nerul / Belapur",
+          "is_popular": false,
+          "latitude": 19.0468,
+          "longitude": 73.0248
+        },
+        {
+          "name": "Panvel / Ulwe",
+          "is_popular": false,
+          "latitude": 19.0487,
+          "longitude": 72.8694
+        }
+      ]
+    },
+    {
+      "slug": "south-mumbai",
+      "name": "South Mumbai (Island City)",
+      "areas": [
+        {
+          "name": "Colaba",
+          "is_popular": true,
+          "latitude": 18.9151,
+          "longitude": 72.826
+        },
+        {
+          "name": "Nariman Point / Fort",
+          "is_popular": true,
+          "latitude": 18.9288,
+          "longitude": 72.8221
+        },
+        {
+          "name": "Cuffe Parade",
+          "is_popular": false,
+          "latitude": 18.9158,
+          "longitude": 72.8189
+        },
+        {
+          "name": "Malabar Hill / Breach Candy",
+          "is_popular": false,
+          "latitude": 18.9582,
+          "longitude": 72.8034
+        },
+        {
+          "name": "Marine Lines / Churchgate",
+          "is_popular": false,
+          "latitude": 18.9336,
+          "longitude": 72.8284
+        },
+        {
+          "name": "Tardeo / Byculla",
+          "is_popular": false,
+          "latitude": 18.987,
+          "longitude": 72.8379
+        }
+      ]
+    },
+    {
+      "slug": "thane",
+      "name": "Thane & Extended Central",
+      "areas": [
+        {
+          "name": "Thane West",
+          "is_popular": true,
+          "latitude": 19.2597,
+          "longitude": 72.9691
+        },
+        {
+          "name": "Ghodbunder Road / Hiranandani",
+          "is_popular": false,
+          "latitude": 19.2608,
+          "longitude": 72.9675
+        },
+        {
+          "name": "Kalyan / Dombivli",
+          "is_popular": false,
+          "latitude": 19.0512,
+          "longitude": 72.9293
+        }
+      ]
+    },
+    {
+      "slug": "western-suburbs",
+      "name": "Western Suburbs",
+      "areas": [
+        {
+          "name": "Andheri East / SEEPZ",
+          "is_popular": true,
+          "latitude": 19.1159,
+          "longitude": 72.8542
+        },
+        {
+          "name": "Andheri West / Lokhandwala",
+          "is_popular": true,
+          "latitude": 19.1172,
+          "longitude": 72.834
+        },
+        {
+          "name": "Juhu / Vile Parle",
+          "is_popular": true,
+          "latitude": 19.0948,
+          "longitude": 72.8283
+        },
+        {
+          "name": "Borivali / Dahisar",
+          "is_popular": false,
+          "latitude": 19.2403,
+          "longitude": 72.8535
+        },
+        {
+          "name": "Goregaon",
+          "is_popular": false,
+          "latitude": 19.1649,
+          "longitude": 72.8495
+        },
+        {
+          "name": "Malad / Kandivali",
+          "is_popular": false,
+          "latitude": 19.1952,
+          "longitude": 72.8476
+        },
+        {
+          "name": "Mira Road / Bhayandar",
+          "is_popular": false,
+          "latitude": 19.2813,
+          "longitude": 72.8748
+        }
+      ]
+    }
+  ],
+  "compatibility": [
+    {
+      "zone_a": "bkc-bandra",
+      "zone_b": "central-mumbai",
+      "score": 80,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-mumbai",
+      "zone_b": "south-mumbai",
+      "score": 80,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "bkc-bandra",
+      "zone_b": "western-suburbs",
+      "score": 76,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-suburbs",
+      "zone_b": "thane",
+      "score": 78,
+      "bidirectional": true
+    },
+    {
+      "zone_a": "central-suburbs",
+      "zone_b": "navi-mumbai",
+      "score": 74,
+      "bidirectional": true
+    }
+  ],
+  "sample_flights": [
+    {
+      "airline_code": "6E",
+      "flight_number": "5012",
+      "origin_iata": "DEL",
+      "arrival_time": "10:30"
+    },
+    {
+      "airline_code": "AI",
+      "flight_number": "642",
+      "origin_iata": "BLR",
+      "arrival_time": "15:20"
+    },
+    {
+      "airline_code": "QP",
+      "flight_number": "1401",
+      "origin_iata": "HYD",
+      "arrival_time": "20:10"
+    }
+  ]
+}

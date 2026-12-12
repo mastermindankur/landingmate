@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --lm-navy: #0b1f3a;
+  --lm-navy-light: #16325b;
+  --lm-sky: #0284c7;
+  --lm-sky-soft: #e0f2fe;
+  --lm-amber: #f59e0b;
+  --lm-amber-dark: #d97706;
+  --lm-bg: #f8fafc;
+  --lm-surface: #ffffff;
+  --lm-border: #e2e8f0;
+  --lm-text: #0f172a;
+  --lm-text-muted: #475569;
+}
+
+@theme inline {
+  --color-navy: var(--lm-navy);
+  --color-navy-light: var(--lm-navy-light);
+  --color-sky-brand: var(--lm-sky);
+  --color-sky-soft: var(--lm-sky-soft);
+  --color-amber-accent: var(--lm-amber);
+  --color-amber-accent-dark: var(--lm-amber-dark);
+  --color-surface: var(--lm-surface);
+  --color-subtle-bg: var(--lm-bg);
+  --color-border-subtle: var(--lm-border);
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--lm-bg);
+  color: var(--lm-text);
+  font-family: var(--font-sans);
+}
+
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--lm-sky);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 50;
+  background: var(--lm-navy);
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}

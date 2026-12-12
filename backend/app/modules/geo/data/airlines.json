@@ -1,0 +1,34 @@
+[
+  {
+    "iata_code": "6E",
+    "name": "IndiGo"
+  },
+  {
+    "iata_code": "AI",
+    "name": "Air India"
+  },
+  {
+    "iata_code": "EK",
+    "name": "Emirates"
+  },
+  {
+    "iata_code": "EY",
+    "name": "Etihad Airways"
+  },
+  {
+    "iata_code": "IX",
+    "name": "Air India Express"
+  },
+  {
+    "iata_code": "QP",
+    "name": "Akasa Air"
+  },
+  {
+    "iata_code": "QR",
+    "name": "Qatar Airways"
+  },
+  {
+    "iata_code": "SG",
+    "name": "SpiceJet"
+  }
+]
