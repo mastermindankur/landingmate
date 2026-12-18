@@ -11,6 +11,7 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
+import { HeroCarousel } from "@/components/HeroCarousel";
 
 export default function HomePage() {
   return (
@@ -63,50 +64,9 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Concrete Fare-Split & Peace-of-Mind Card */}
+          {/* Interactive 3-Slide Value Carousel */}
           <div className="lg:col-span-5">
-            <div className="rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur">
-              <div className="flex items-center justify-between text-xs font-semibold text-sky-200">
-                <span>EXAMPLE AIRPORT RIDE</span>
-                <span>22:15 IST ARRIVAL</span>
-              </div>
-              <p className="mt-2 text-lg font-bold text-white">
-                DEL → Gurgaon Cyber City
-              </p>
-              <p className="mt-1 text-xs text-slate-300">
-                Typical airport Uber/Ola fare: ~₹1,000
-              </p>
-
-              <div className="mt-4 grid grid-cols-2 gap-3">
-                <div className="rounded-xl bg-white/10 p-3.5">
-                  <p className="text-[11px] font-semibold uppercase text-slate-300">
-                    Riding Solo
-                  </p>
-                  <p className="mt-1 text-xl font-extrabold text-white">
-                    ₹1,000
-                  </p>
-                  <p className="mt-0.5 text-[11px] text-slate-300">
-                    Full fare, solo ride
-                  </p>
-                </div>
-                <div className="rounded-xl bg-emerald-500/20 p-3.5 ring-1 ring-emerald-400/40">
-                  <p className="text-[11px] font-semibold uppercase text-emerald-200">
-                    With 1 Co-Traveller
-                  </p>
-                  <p className="mt-1 text-xl font-extrabold text-emerald-300">
-                    ₹500 each
-                  </p>
-                  <p className="mt-0.5 text-[11px] text-emerald-100">
-                    50% saved + safer ride
-                  </p>
-                </div>
-              </div>
-
-              <p className="mt-4 text-xs leading-relaxed text-slate-200">
-                Share with 2 co-travellers and pay ~₹335 each. Meet at the
-                arrival gate, book your own Uber/Ola, and go.
-              </p>
-            </div>
+            <HeroCarousel />
           </div>
         </div>
       </section>
