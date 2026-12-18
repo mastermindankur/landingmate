@@ -47,6 +47,14 @@ export function Navbar() {
             </span>
           ) : user ? (
             <>
+              {user.role === "admin" && (
+                <Link
+                  href="/admin"
+                  className="inline-flex min-h-11 items-center rounded-xl bg-sky-100 px-3 py-2 text-xs font-bold text-[#0284C7] hover:bg-sky-200"
+                >
+                  Admin
+                </Link>
+              )}
               <Link
                 href="/profile"
                 className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-sm font-semibold text-[#0B1F3A] hover:bg-slate-100"

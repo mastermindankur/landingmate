@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     database_url: str = "sqlite:///./landingmate.db"
     postgres_uri: str | None = None
     cors_origins: list[str] = ["http://localhost:3000"]
+    admin_emails: list[str] = []
     log_level: str = "INFO"
 
     jwt_secret_key: str = "dev-only-landingmate-secret-key-change-before-prod-2026"

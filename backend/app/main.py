@@ -11,6 +11,7 @@ from app.core.config import get_settings
 from app.core.database import SessionLocal
 from app.core.logging import configure_logging
 from app.core.rate_limit import limiter
+from app.modules.admin.router import router as admin_router
 from app.modules.auth.router import router as auth_router
 from app.modules.geo.router import router as geo_router
 from app.modules.geo.seed import seed_hyd_data
@@ -75,3 +76,4 @@ app.include_router(geo_router, prefix="/api/v1")
 app.include_router(trips_router, prefix="/api/v1")
 app.include_router(matching_router, prefix="/api/v1")
 app.include_router(groups_router, prefix="/api/v1")
+app.include_router(admin_router, prefix="/api/v1")

@@ -5,6 +5,7 @@ from fastapi import APIRouter, Cookie, Depends, HTTPException, Request, Response
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.core.config import get_settings
 from app.core.database import get_db
 from app.core.rate_limit import limiter
 from app.core.security import (
@@ -57,6 +58,7 @@ def register(
         )
 
     display_name = (payload.display_name or payload.first_name).strip()
+    admin_set = {e.strip().lower() for e in get_settings().admin_emails}
     user = User(
         email=normalized_email,
         password_hash=hash_password(payload.password),
@@ -65,6 +67,7 @@ def register(
         display_name=display_name,
         whatsapp_number=payload.whatsapp_number,
         share_whatsapp_with_group=payload.share_whatsapp_with_group,
+        role="admin" if normalized_email in admin_set else "user",
     )
     db.add(user)
     db.flush()
@@ -107,6 +110,13 @@ def login(
             status_code=status.HTTP_403_FORBIDDEN,
             detail="Account is suspended.",
         )
+
+    admin_set = {e.strip().lower() for e in get_settings().admin_emails}
+    if normalized_email in admin_set and user.role != "admin":
+        user.role = "admin"
+        db.add(user)
+        db.commit()
+        db.refresh(user)
 
     return _issue_session(response, user, "Logged in successfully.")
 

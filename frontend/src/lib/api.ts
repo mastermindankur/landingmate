@@ -168,6 +168,41 @@ export interface MatchListResponse {
   open_groups: RideGroupSummary[];
 }
 
+export interface AdminStats {
+  total_users: number;
+  signed_up_today_ist: number;
+  active_travel_requests: number;
+  matched_travel_requests: number;
+  total_airports: number;
+  total_localities: number;
+}
+
+export interface AdminUserItem {
+  id: string;
+  email: string;
+  display_name: string;
+  first_name: string;
+  role: string;
+  is_active: boolean;
+  is_suspended: boolean;
+  created_at: string;
+}
+
+export interface AdminTravelRequestItem {
+  id: string;
+  user_display_name: string;
+  user_email: string;
+  airport_iata: string;
+  locality_name: string;
+  arrival_date: string;
+  arrival_time: string;
+  passenger_count: number;
+  luggage_count: number;
+  max_wait_minutes: number;
+  status: string;
+  created_at: string;
+}
+
 const API_BASE_URL =
   process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:8000/api/v1";
 
@@ -402,5 +437,29 @@ export function respondToJoinRequest(
 export function leaveRideGroup(groupId: string): Promise<{ message: string }> {
   return apiRequest<{ message: string }>(`/ride-groups/${groupId}/leave`, {
     method: "POST",
+  });
+}
+
+export function fetchAdminStats(): Promise<AdminStats> {
+  return apiRequest<AdminStats>("/admin/stats", { cache: "no-store" });
+}
+
+export function fetchAdminUsers(): Promise<AdminUserItem[]> {
+  return apiRequest<AdminUserItem[]>("/admin/users", { cache: "no-store" });
+}
+
+export function setAdminUserSuspension(
+  userId: string,
+  isSuspended: boolean
+): Promise<AdminUserItem> {
+  return apiRequest<AdminUserItem>(`/admin/users/${userId}/suspend`, {
+    method: "PATCH",
+    body: JSON.stringify({ is_suspended: isSuspended }),
+  });
+}
+
+export function fetchAdminTravelRequests(): Promise<AdminTravelRequestItem[]> {
+  return apiRequest<AdminTravelRequestItem[]>("/admin/travel-requests", {
+    cache: "no-store",
   });
 }
