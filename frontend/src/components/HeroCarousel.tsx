@@ -31,22 +31,19 @@ const SLIDES: SlideMeta[] = [
     id: "split-fare",
     eyebrow: "SAME AIRPORT, SAME DIRECTION",
     badge: "HYD → Gachibowli",
-    footer:
-      "Most passengers head toward common destinations. Share an Uber, Ola, or Rapido instead of paying solo.",
+    footer: "Share an Uber, Ola, or Rapido instead of paying solo.",
   },
   {
     id: "flight-entry",
     eyebrow: "ENTER FLIGHT & ARRIVAL TIME",
     badge: "EXTREMELY SIMPLE",
-    footer:
-      "Just enter your flight number, arrival time, and destination to see fellow travellers heading the same way.",
+    footer: "Instant matches heading to your side of the city.",
   },
   {
     id: "split-and-go",
     eyebrow: "CONNECT & SPLIT THE FARE",
     badge: "UBER • OLA • RAPIDO",
-    footer:
-      "Connect on WhatsApp at the arrival gate, share your cab, and split the fare effortlessly.",
+    footer: "1-tap WhatsApp at the gate, then Hide Me once matched.",
   },
 ];
 
