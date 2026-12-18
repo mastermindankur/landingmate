@@ -112,43 +112,37 @@ function SameDirectionVisual() {
         </span>
       </div>
 
-      <div className="grid grid-cols-3 gap-2 pt-1">
+      <div className="grid grid-cols-2 gap-3 pt-1">
         {[
           {
-            initials: "You",
+            name: "You",
             time: "22:15",
             area: "Gachibowli",
             ring: "border-[#F59E0B]/60 bg-[#F59E0B]/15",
             avatar: "bg-[#F59E0B] text-[#0B1F3A]",
           },
           {
-            initials: "AN",
+            name: "Ananya",
             time: "22:20",
             area: "Madhapur",
             ring: "border-emerald-400/50 bg-emerald-500/15",
             avatar: "bg-emerald-400 text-[#0B1F3A]",
           },
-          {
-            initials: "RK",
-            time: "22:30",
-            area: "Kondapur",
-            ring: "border-sky-400/50 bg-sky-500/15",
-            avatar: "bg-sky-400 text-[#0B1F3A]",
-          },
         ].map((person) => (
           <div
-            key={person.initials}
-            className={`flex flex-col items-center rounded-xl border p-2.5 text-center ${person.ring}`}
+            key={person.name}
+            className={`flex flex-col items-center rounded-xl border p-3 text-center ${person.ring}`}
           >
             <span
-              className={`flex h-8 w-8 items-center justify-center rounded-full text-xs font-extrabold ${person.avatar}`}
+              className={`flex h-9 w-9 items-center justify-center rounded-full ${person.avatar}`}
+              aria-hidden="true"
             >
-              {person.initials}
+              <User className="h-4 w-4" />
             </span>
-            <p className="mt-1.5 text-[11px] font-bold text-white">
-              {person.time}
+            <p className="mt-2 text-xs font-bold text-white">{person.name}</p>
+            <p className="text-[11px] font-medium text-emerald-200">
+              {person.time} • {person.area}
             </p>
-            <p className="truncate text-[10px] text-slate-300">{person.area}</p>
           </div>
         ))}
       </div>
@@ -187,7 +181,7 @@ function SaveFareVisual() {
 
         <div className="relative rounded-xl border border-emerald-400/50 bg-emerald-500/15 p-3.5 text-center">
           <span className="absolute -top-2.5 right-3 rounded-full bg-[#16A34A] px-2.5 py-0.5 text-[10px] font-extrabold text-white shadow">
-            SAVE 67%
+            SAVE 50%
           </span>
           <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-200">
             Shared Ride
@@ -197,21 +191,26 @@ function SaveFareVisual() {
             aria-hidden="true"
           >
             {[
-              { label: "You", cls: "bg-[#F59E0B] text-[#0B1F3A]" },
-              { label: "AN", cls: "bg-emerald-400 text-[#0B1F3A]" },
-              { label: "RK", cls: "bg-sky-400 text-[#0B1F3A]" },
+              { name: "You", cls: "bg-[#F59E0B] text-[#0B1F3A]" },
+              { name: "Ananya", cls: "bg-emerald-400 text-[#0B1F3A]" },
             ].map((p) => (
               <span
-                key={p.label}
-                className={`flex h-7 w-7 items-center justify-center rounded-full text-[10px] font-extrabold ${p.cls}`}
+                key={p.name}
+                title={p.name}
+                className={`flex h-7 w-7 items-center justify-center rounded-full ${p.cls}`}
               >
-                {p.label}
+                <User className="h-3.5 w-3.5" />
               </span>
             ))}
           </div>
-          <p className="mt-2 text-2xl font-extrabold text-emerald-300">
-            ₹335
-            <span className="text-xs font-semibold text-emerald-100">/ea</span>
+          <p className="mt-1 text-[10px] font-medium text-emerald-100">
+            You + Ananya
+          </p>
+          <p className="mt-1 text-2xl font-extrabold text-emerald-300">
+            ₹500
+            <span className="ml-1 text-xs font-semibold text-emerald-100">
+              each
+            </span>
           </p>
         </div>
       </div>
@@ -268,12 +267,12 @@ export function HeroCarousel() {
       </div>
 
       {/* Headline */}
-      <p className="mt-2 text-lg font-extrabold tracking-tight text-white sm:text-xl">
+      <p className="mt-2 text-base font-extrabold leading-snug tracking-tight text-white sm:text-[17px]">
         {slide.headline}
       </p>
 
       {/* Visual Stage */}
-      <div className="mt-3.5 flex min-h-[168px] items-center">
+      <div className="mt-3 flex h-[196px] items-center">
         <div className="w-full">
           {slide.id === "land" && <LandVisual />}
           {slide.id === "match" && <SameDirectionVisual />}
