@@ -33,10 +33,9 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
-              Someone landing around your time is already heading to your side
-              of the city. Find your co-traveller in 30 seconds, connect on
-              WhatsApp, and split an Uber, Ola, or airport cab—safer, faster,
-              and half the cost.
+              Most travellers landing at the same airport are heading to common
+              destinations. Just enter your flight number and arrival time to
+              match with fellow travellers and split an Uber, Ola, or Rapido.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
