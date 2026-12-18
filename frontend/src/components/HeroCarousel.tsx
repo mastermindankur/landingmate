@@ -9,7 +9,6 @@ import {
   ChevronRight,
   Clock,
   IndianRupee,
-  Lock,
   MapPin,
   MessageCircle,
   PlaneLanding,
@@ -21,7 +20,6 @@ interface SlideMeta {
   id: string;
   eyebrow: string;
   badge: string;
-  footer: string;
 }
 
 const AUTO_SLIDE_MS = 4000;
@@ -29,21 +27,18 @@ const AUTO_SLIDE_MS = 4000;
 const SLIDES: SlideMeta[] = [
   {
     id: "split-fare",
-    eyebrow: "SAME AIRPORT, SAME DIRECTION",
+    eyebrow: "SPLIT THE CAB FARE",
     badge: "HYD → Gachibowli",
-    footer: "Share an Uber, Ola, or Rapido instead of paying solo.",
   },
   {
     id: "flight-entry",
-    eyebrow: "ENTER FLIGHT & ARRIVAL TIME",
-    badge: "EXTREMELY SIMPLE",
-    footer: "Instant matches heading to your side of the city.",
+    eyebrow: "ENTER FLIGHT & TIME",
+    badge: "AUTO-MATCH",
   },
   {
     id: "split-and-go",
-    eyebrow: "CONNECT & SPLIT THE FARE",
+    eyebrow: "1-TAP WHATSAPP & GO",
     badge: "UBER • OLA • RAPIDO",
-    footer: "1-tap WhatsApp at the gate, then Hide Me once matched.",
   },
 ];
 
@@ -56,27 +51,19 @@ function SplitFareVisual() {
           <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-sky-500/25 text-sky-300">
             <PlaneLanding className="h-4 w-4" aria-hidden="true" />
           </span>
-          <div>
-            <p className="leading-tight">HYD Airport</p>
-            <p className="text-[10px] font-normal text-slate-300">22:15 IST</p>
-          </div>
+          <span>HYD</span>
         </div>
 
-        <div className="mx-2 flex flex-1 items-center gap-1">
+        <div className="mx-3 flex flex-1 items-center gap-1.5">
           <span className="h-1.5 w-1.5 rounded-full bg-sky-400" />
-          <div className="h-px flex-1 border-t border-dashed border-sky-300/60" />
-          <span className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-medium text-slate-200">
-            Common route
-          </span>
-          <div className="h-px flex-1 border-t border-dashed border-emerald-300/60" />
+          <div className="h-px flex-1 border-t border-dashed border-white/40" />
+          <Car className="h-4 w-4 text-amber-300" aria-hidden="true" />
+          <div className="h-px flex-1 border-t border-dashed border-white/40" />
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
         </div>
 
-        <div className="flex items-center gap-2 text-right font-semibold text-white">
-          <div>
-            <p className="leading-tight">Gachibowli</p>
-            <p className="text-[10px] font-normal text-slate-300">Cab ~₹1,000</p>
-          </div>
+        <div className="flex items-center gap-2 font-semibold text-white">
+          <span>Gachibowli</span>
           <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-500/25 text-emerald-300">
             <MapPin className="h-4 w-4" aria-hidden="true" />
           </span>
@@ -85,17 +72,14 @@ function SplitFareVisual() {
 
       {/* Solo vs Shared visual seat comparison */}
       <div className="grid grid-cols-2 gap-3">
-        <div className="rounded-xl border border-white/10 bg-white/5 p-3.5">
-          <div className="flex items-center justify-between">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-300">
-              Riding Solo
-            </span>
-            <span className="rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-slate-300">
-              1/4 seats
-            </span>
-          </div>
-
-          <div className="mt-3 flex items-center gap-1.5" aria-hidden="true">
+        <div className="rounded-xl border border-white/10 bg-white/5 p-4 text-center">
+          <p className="text-[11px] font-semibold uppercase tracking-wide text-slate-300">
+            Solo
+          </p>
+          <div
+            className="mt-3 flex items-center justify-center gap-1.5"
+            aria-hidden="true"
+          >
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-slate-200/20 text-white">
               <User className="h-3.5 w-3.5" />
             </span>
@@ -108,27 +92,22 @@ function SplitFareVisual() {
               </span>
             ))}
           </div>
-
-          <p className="mt-3 text-xl font-extrabold text-slate-200 line-through decoration-rose-400/80 decoration-2">
+          <p className="mt-3 text-2xl font-extrabold text-slate-300 line-through decoration-rose-400/80 decoration-2">
             ₹1,000
           </p>
-          <p className="text-[11px] text-slate-400">Rising solo cab fare</p>
         </div>
 
-        <div className="relative rounded-xl border border-emerald-400/40 bg-emerald-500/15 p-3.5">
+        <div className="relative rounded-xl border border-emerald-400/40 bg-emerald-500/15 p-4 text-center">
           <span className="absolute -top-2.5 right-3 rounded-full bg-[#16A34A] px-2 py-0.5 text-[10px] font-bold text-white shadow">
-            SAVE 67%
+            -67%
           </span>
-          <div className="flex items-center justify-between">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-emerald-200">
-              Shared Cab
-            </span>
-            <span className="rounded bg-emerald-400/20 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-200">
-              3/4 seats
-            </span>
-          </div>
-
-          <div className="mt-3 flex items-center gap-1.5" aria-hidden="true">
+          <p className="text-[11px] font-semibold uppercase tracking-wide text-emerald-200">
+            Shared
+          </p>
+          <div
+            className="mt-3 flex items-center justify-center gap-1.5"
+            aria-hidden="true"
+          >
             {[
               { initials: "You", bg: "bg-[#F59E0B] text-[#0B1F3A]" },
               { initials: "AK", bg: "bg-emerald-400 text-[#0B1F3A]" },
@@ -145,11 +124,10 @@ function SplitFareVisual() {
               +1
             </span>
           </div>
-
-          <p className="mt-3 text-xl font-extrabold text-emerald-300">
-            ₹335 <span className="text-xs font-semibold text-emerald-100">/ person</span>
+          <p className="mt-3 text-2xl font-extrabold text-emerald-300">
+            ₹335
+            <span className="text-xs font-semibold text-emerald-100">/ea</span>
           </p>
-          <p className="text-[11px] text-emerald-100">Uber, Ola or Rapido</p>
         </div>
       </div>
     </div>
@@ -158,59 +136,47 @@ function SplitFareVisual() {
 
 function FlightEntryVisual() {
   return (
-    <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2.5 rounded-xl border border-white/15 bg-[#08172B]/80 p-3.5">
-      {/* Left: Simple 3-field Input Card */}
-      <div className="space-y-2 rounded-xl border border-white/10 bg-white/10 p-3">
-        <p className="text-[10px] font-bold uppercase tracking-wider text-sky-200">
-          Your Details
-        </p>
-        <div className="flex items-center gap-2 rounded-lg bg-[#0B1F3A]/80 px-2.5 py-1.5 text-[11px] text-white">
-          <PlaneLanding className="h-3.5 w-3.5 shrink-0 text-sky-300" aria-hidden="true" />
-          <span className="font-semibold">6E 214</span>
+    <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 rounded-xl border border-white/15 bg-[#08172B]/80 p-4">
+      {/* Left: 3-icon input */}
+      <div className="space-y-2.5">
+        <div className="flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-xs text-white">
+          <PlaneLanding className="h-4 w-4 shrink-0 text-sky-300" aria-hidden="true" />
+          <span className="font-bold">6E 214</span>
         </div>
-        <div className="flex items-center gap-2 rounded-lg bg-[#0B1F3A]/80 px-2.5 py-1.5 text-[11px] text-white">
-          <Clock className="h-3.5 w-3.5 shrink-0 text-amber-300" aria-hidden="true" />
-          <span className="font-semibold">22:15 IST</span>
+        <div className="flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-xs text-white">
+          <Clock className="h-4 w-4 shrink-0 text-amber-300" aria-hidden="true" />
+          <span className="font-bold">22:15</span>
         </div>
-        <div className="flex items-center gap-2 rounded-lg bg-[#0B1F3A]/80 px-2.5 py-1.5 text-[11px] text-white">
-          <MapPin className="h-3.5 w-3.5 shrink-0 text-emerald-300" aria-hidden="true" />
-          <span className="truncate font-semibold">Gachibowli</span>
+        <div className="flex items-center gap-2 rounded-lg bg-white/10 px-3 py-2 text-xs text-white">
+          <MapPin className="h-4 w-4 shrink-0 text-emerald-300" aria-hidden="true" />
+          <span className="truncate font-bold">Gachibowli</span>
         </div>
       </div>
 
       {/* Center Arrow */}
-      <div className="flex flex-col items-center gap-1">
-        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F59E0B] text-[#0B1F3A] shadow">
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
-        </span>
-        <span className="text-[9px] font-bold uppercase tracking-wide text-amber-300">
-          Match
-        </span>
-      </div>
+      <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F59E0B] text-[#0B1F3A] shadow">
+        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      </span>
 
-      {/* Right: Instant Co-Traveller Matches */}
-      <div className="space-y-2 rounded-xl border border-emerald-400/35 bg-emerald-500/10 p-3">
-        <p className="text-[10px] font-bold uppercase tracking-wider text-emerald-200">
-          Same Direction
-        </p>
-
-        <div className="flex items-center gap-2 rounded-lg bg-white/10 p-2">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-400 text-[10px] font-bold text-[#0B1F3A]">
+      {/* Right: Visual Matches */}
+      <div className="space-y-2.5">
+        <div className="flex items-center gap-2.5 rounded-xl border border-emerald-400/35 bg-emerald-500/15 p-2.5">
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-400 text-xs font-bold text-[#0B1F3A]">
             AN
           </span>
           <div className="min-w-0">
-            <p className="truncate text-[11px] font-bold text-white">Ananya</p>
-            <p className="truncate text-[10px] text-emerald-200">22:20 • Madhapur</p>
+            <p className="truncate text-xs font-bold text-white">Ananya</p>
+            <p className="truncate text-[11px] text-emerald-200">22:20</p>
           </div>
         </div>
 
-        <div className="flex items-center gap-2 rounded-lg bg-white/10 p-2">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-sky-400 text-[10px] font-bold text-[#0B1F3A]">
+        <div className="flex items-center gap-2.5 rounded-xl border border-sky-400/35 bg-sky-500/15 p-2.5">
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sky-400 text-xs font-bold text-[#0B1F3A]">
             RK
           </span>
           <div className="min-w-0">
-            <p className="truncate text-[11px] font-bold text-white">Rohan</p>
-            <p className="truncate text-[10px] text-sky-200">22:30 • Kondapur</p>
+            <p className="truncate text-xs font-bold text-white">Rohan</p>
+            <p className="truncate text-[11px] text-sky-200">22:30</p>
           </div>
         </div>
       </div>
@@ -220,59 +186,39 @@ function FlightEntryVisual() {
 
 function SplitAndGoVisual() {
   return (
-    <div className="space-y-3">
-      {/* 3-Step Visual Flow */}
-      <div className="grid grid-cols-[1fr_auto_1.2fr_auto_1fr] items-center gap-1.5">
-        {/* Step 1: Tap Match */}
-        <div className="flex flex-col items-center rounded-xl border border-white/15 bg-white/10 p-2.5 text-center">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F59E0B] text-xs font-bold text-[#0B1F3A]">
-            AN
-          </span>
-          <p className="mt-1.5 text-[11px] font-bold text-white">Fellow</p>
-          <span className="mt-1.5 inline-flex items-center gap-1 rounded-md bg-[#16A34A] px-2 py-1 text-[10px] font-bold text-white">
-            <MessageCircle className="h-3 w-3" aria-hidden="true" />
-            Connect
-          </span>
-        </div>
-
-        <ArrowRight className="h-4 w-4 text-sky-300" aria-hidden="true" />
-
-        {/* Step 2: Pre-filled WhatsApp Bubble */}
-        <div className="rounded-xl border border-emerald-400/40 bg-[#14532D]/90 p-2.5 shadow">
-          <div className="flex items-center gap-1 text-[10px] font-semibold text-emerald-200">
-            <MessageCircle className="h-3 w-3" aria-hidden="true" />
-            WhatsApp
-          </div>
-          <p className="mt-1 text-[10px] leading-snug text-emerald-50">
-            &ldquo;Landing HYD 22:15 → Gachibowli. Share an Uber or Ola?&rdquo;
-          </p>
-          <div className="mt-1 flex justify-end text-sky-300">
-            <CheckCheck className="h-3.5 w-3.5" aria-hidden="true" />
-          </div>
-        </div>
-
-        <ArrowRight className="h-4 w-4 text-emerald-300" aria-hidden="true" />
-
-        {/* Step 3: Split Cab Fare */}
-        <div className="flex flex-col items-center rounded-xl border border-sky-400/30 bg-sky-500/15 p-2.5 text-center">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-sky-400/25 text-sky-200">
-            <Car className="h-5 w-5" aria-hidden="true" />
-          </span>
-          <p className="mt-1.5 text-[11px] font-bold text-white">Split Fare</p>
-          <span className="mt-1 text-[10px] text-emerald-300">50–70% off</span>
-        </div>
+    <div className="grid grid-cols-[1fr_auto_1.1fr_auto_1fr] items-center gap-2 py-3">
+      {/* Step 1 */}
+      <div className="flex flex-col items-center rounded-xl border border-white/15 bg-white/10 p-3 text-center">
+        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F59E0B] text-xs font-bold text-[#0B1F3A]">
+          AN
+        </span>
+        <span className="mt-2.5 inline-flex items-center gap-1 rounded-md bg-[#16A34A] px-2.5 py-1 text-[10px] font-bold text-white">
+          <MessageCircle className="h-3 w-3" aria-hidden="true" />
+          Tap
+        </span>
       </div>
 
-      {/* Bottom Ride Options + Privacy Strip */}
-      <div className="grid grid-cols-2 gap-2.5 text-[11px]">
-        <div className="flex items-center gap-2 rounded-xl bg-white/10 px-3 py-2 text-slate-200">
-          <Car className="h-4 w-4 shrink-0 text-sky-300" aria-hidden="true" />
-          <span>Uber • Ola • Rapido</span>
-        </div>
-        <div className="flex items-center gap-2 rounded-xl bg-amber-500/15 px-3 py-2 text-amber-200 ring-1 ring-amber-400/30">
-          <Lock className="h-4 w-4 shrink-0 text-amber-300" aria-hidden="true" />
-          <span>Hide Me in 1 click</span>
-        </div>
+      <ArrowRight className="h-4 w-4 text-sky-300" aria-hidden="true" />
+
+      {/* Step 2 */}
+      <div className="flex flex-col items-center rounded-xl border border-emerald-400/40 bg-[#14532D]/90 p-3 text-center shadow">
+        <MessageCircle className="h-7 w-7 text-emerald-300" aria-hidden="true" />
+        <p className="mt-2 text-[11px] font-semibold text-emerald-50">
+          &ldquo;Share cab?&rdquo;
+        </p>
+        <CheckCheck className="mt-1 h-3.5 w-3.5 text-sky-300" aria-hidden="true" />
+      </div>
+
+      <ArrowRight className="h-4 w-4 text-emerald-300" aria-hidden="true" />
+
+      {/* Step 3 */}
+      <div className="flex flex-col items-center rounded-xl border border-sky-400/30 bg-sky-500/15 p-3 text-center">
+        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-400/25 text-sky-200">
+          <Car className="h-5 w-5" aria-hidden="true" />
+        </span>
+        <span className="mt-2.5 text-[11px] font-bold text-emerald-300">
+          50–70% off
+        </span>
       </div>
     </div>
   );
@@ -316,19 +262,16 @@ export function HeroCarousel() {
       </div>
 
       {/* Visual Stage */}
-      <div className="mt-4 min-h-[214px]">
-        {slide.id === "split-fare" && <SplitFareVisual />}
-        {slide.id === "flight-entry" && <FlightEntryVisual />}
-        {slide.id === "split-and-go" && <SplitAndGoVisual />}
+      <div className="mt-4 flex min-h-[196px] items-center">
+        <div className="w-full">
+          {slide.id === "split-fare" && <SplitFareVisual />}
+          {slide.id === "flight-entry" && <FlightEntryVisual />}
+          {slide.id === "split-and-go" && <SplitAndGoVisual />}
+        </div>
       </div>
 
-      {/* Concise caption */}
-      <p className="mt-3 min-h-9 text-xs leading-relaxed text-slate-200">
-        {slide.footer}
-      </p>
-
       {/* Carousel Controls */}
-      <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-3">
+      <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3">
         <div
           className="flex items-center gap-1.5"
           role="tablist"
