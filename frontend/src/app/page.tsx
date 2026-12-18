@@ -11,7 +11,6 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-import { ApiStatusBadge } from "@/components/ApiStatusBadge";
 
 export default function HomePage() {
   return (
@@ -60,7 +59,7 @@ export default function HomePage() {
               <span aria-hidden="true">•</span>
               <span>No app download</span>
               <span aria-hidden="true">•</span>
-              <ApiStatusBadge />
+              <span>Direct WhatsApp connect</span>
             </div>
           </div>
 
